@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.20506</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <RootNamespace></RootNamespace>
+    <ProjectGuid>{9D4A0EB3-AB8C-EAC2-4F68-9800F9B354C3}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <BaseDirectory>Assets</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Temp\bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_5_6_6;UNITY_5_6;UNITY_5;ENABLE_GENERICS;ENABLE_PVR_GI;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_RUNTIME_NAVMESH_BUILDING;ENABLE_SPRITERENDERER_FLIPPING;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_WWW;ENABLE_CLOUD_HUB;ENABLE_CLOUD_PROJECT_ID;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_METRICS;ENABLE_EDITOR_METRICS_CACHING;ENABLE_NATIVE_ARRAY;INCLUDE_DYNAMIC_GI;INCLUDE_GI;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;INCLUDE_PUBNUB;ENABLE_PLAYMODE_TESTS_RUNNER;ENABLE_SCRIPTING_NEW_CSHARP_COMPILER;UNITY_N3DS;UNITY_N3DS_API;ENABLE_AUDIO;ENABLE_CLOTH;ENABLE_MICROPHONE;MIC_NOT_SUPPORTED_BY_FMOD;ENABLE_PLATFORMSOCKETS;SUPPORT_THREADS;ENABLE_NETWORK;ENABLE_UNET;ENABLE_WEBCAM;ENABLE_IL2CPP;NET_2_0_SUBSET;ENABLE_PROFILER;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_NATIVE_ARRAY_CHECKS;UNITY_TEAM_LICENSE;UNITY_PRO_LICENSE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Temp\bin\Release\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.XML" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="UnityEngine">
+      <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/PlaybackEngines/N3DS/Tools/UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor">
+      <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/Managed/UnityEditor.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+     <Compile Include="Assets\EnemyDetection.cs" />
+     <Compile Include="Assets\FPSLIMITER.cs" />
+     <Compile Include="Assets\LightmapExample\Rotate.cs" />
+     <Compile Include="Assets\PlayerPhysics.cs" />
+     <Compile Include="Assets\TitleScreen\Credits.cs" />
+     <Compile Include="Assets\TitleScreen\FpsCounter.cs" />
+     <Compile Include="Assets\TitleScreen\MainMenu.cs" />
+     <Compile Include="Assets\TitleScreenActivator.cs" />
+     <Compile Include="Assets\load.cs" />
+     <Compile Include="Assets\musicmanager.cs" />
+     <Compile Include="Assets\rotate.cs" />
+     <Compile Include="Assets\rotatetlust.cs" />
+     <None Include="Assets\shaders\Terrain3Layer.shader" />
+     <None Include="Assets\shaders\self ilumiation.shader" />
+     <None Include="Assets\shaders\VegetationWindyGrass.shader" />
+     <None Include="Assets\shaders\VegetationLeaves.shader" />
+     <None Include="Assets\shaders\DiffuseDetailTransparent.shader" />
+     <None Include="Assets\shaders\ColorDissolve.shader" />
+     <None Include="Assets\shaders\Ghost Door.shader" />
+     <None Include="Assets\shaders\Terrain2Layer.shader" />
+     <None Include="Assets\shaders\VegetationWindyLeaves.shader" />
+     <None Include="Assets\shaders\Alpha-VertexLit.shader" />
+     <None Include="Assets\shaders\3DS_Skybox.shader" />
+     <None Include="Assets\shaders\Normal-VertexLit.shader" />
+     <None Include="Assets\shaders\DungeonDiffuse.shader" />
+     <None Include="Assets\shaders\Color.shader" />
+     <None Include="Assets\shaders\Unlit-Color-NoCull.shader" />
+     <None Include="Assets\shaders\LightmapTerrain3Layer.shader" />
+     <None Include="Assets\shaders\SelfIllumination.shader" />
+     <None Include="Assets\shaders\VegetationLeavesLit.shader" />
+     <None Include="Assets\shaders\sonic_rimlit.shader" />
+     <None Include="Assets\shaders\TerrainN3DS.shader" />
+     <None Include="Assets\shaders\VegetationGrass.shader" />
+     <None Include="Assets\shaders\VertexLit Specular.shader" />
+     <None Include="Assets\shaders\FlagShader.shader" />
+     <None Include="Assets\shaders\ShieldShader.shader" />
+     <None Include="Assets\shaders\GhostShader.shader" />
+     <None Include="Assets\shaders\VegetationLeavesNoVertex.shader" />
+     <None Include="Assets\shaders\PulsarIllumination.shader" />
+     <None Include="Assets\shaders\Ghost Fast3DSTextured.shader" />
+     <None Include="Assets\shaders\LightmapTerrain.shader" />
+     <None Include="Assets\shaders\SimpleTerrain.shader" />
+     <None Include="Assets\shaders\PulsarIlluminationBrightPositionLitStatic.shader" />
+     <None Include="Assets\shaders\DiffuseDetail.shader" />
+     <None Include="Assets\shaders\IceShader.shader" />
+     <None Include="Assets\shaders\VertexLit Specular alpha gpt4.shader" />
+     <None Include="Assets\shaders\Simple RimLit.shader" />
+     <None Include="Assets\shaders\SimpleLightmap.shader" />
+     <None Include="Assets\shaders\VegetationGrassNoVertex.shader" />
+     <None Include="Assets\shaders\PulsarIlluminationBrightPosition.shader" />
+     <None Include="Assets\shaders\ShinyGhostTexturedPlayer.shader" />
+     <None Include="Assets\shaders\Ghost Fast3DSTexturedNoCull.shader" />
+     <None Include="Assets\shaders\SelfIlluminationAdjustable.shader" />
+     <None Include="Assets\shaders\DungeonGhostShader.shader" />
+     <None Include="Assets\shaders\PulsarIlluminationBrightPositionLit.shader" />
+     <None Include="Assets\shaders\TextureDissolve.shader" />
+     <None Include="Assets\shaders\PulsarIlluminationBright.shader" />
+     <None Include="Assets\shaders\Normal-Diffuse.shader" />
+     <None Include="Assets\shaders\3ds_text.shader" />
+     <None Include="Assets\shaders\PostProcessVertex.shader" />
+     <None Include="Assets\shaders\Ghost Fast3DS.shader" />
+     <None Include="Assets\shaders\VertexLit Specular alpha bing.shader" />
+     <None Include="Assets\shaders\ShinyGhostTextured.shader" />
+     <None Include="Assets\shaders\Vertex RimLit.shader" />
+     <None Include="Assets\shaders\VegetationIce.shader" />
+     <None Include="Assets\shaders\VertexLit Specular alpha gpt4 fixed.shader" />
+     <None Include="Assets\shaders\VegetationGrassLit.shader" />
+     <None Include="Assets\shaders\SelfIlluminationLit.shader" />
+     <None Include="Assets\shaders\Simple.shader" />
+     <None Include="Assets\shaders\OutlineShader.shader" />
+     <None Include="Assets\LightmapExample\Simple.shader" />
+ <Reference Include="UnityEngine.UI">
+ <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Networking">
+ <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TestRunner">
+ <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/UnityEngine.TestRunner.dll</HintPath>
+ </Reference>
+ <Reference Include="nunit.framework">
+ <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/net35/unity-custom/nunit.framework.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Analytics">
+ <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/UnityAnalytics/UnityEngine.Analytics.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.HoloLens">
+ <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/UnityHoloLens/RuntimeEditor/UnityEngine.HoloLens.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.VR">
+ <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/UnityVR/RuntimeEditor/UnityEngine.VR.dll</HintPath>
+ </Reference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  
+</Project>
