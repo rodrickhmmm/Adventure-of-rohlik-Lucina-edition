@@ -1,0 +1,59 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class PlayerPhysics : MonoBehaviour {
+
+    Rigidbody rb;
+    [SerializeField] Vector3 jump;
+    [SerializeField] bool isGrounded = true;
+    [SerializeField] float timeSinceJump = 0f;
+    [SerializeField] float speedModifier = 1f;
+    [SerializeField] float speed;
+    [SerializeField] GameObject text;
+
+    // Use this for initialization
+    void Start() {
+        rb = GetComponent<Rigidbody>();
+
+    }
+
+    // Update is called once per frame
+    void Update() {
+        Vector2 input = new Vector2();
+        bool jumpButton = false;
+#if UNITY_N3DS && !UNITY_EDITOR
+        UnityEngine.Debug.Log("N3DS");
+        input = UnityEngine.N3DS.GamePad.CirclePad;
+        jumpButton = UnityEngine.N3DS.GamePad.GetButtonTrigger(N3dsButton.A);
+
+#else
+        input = new Vector2(Input.GetAxis("Horizontal"), Input.GetAxis("Vertical"));
+        jumpButton = Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W);
+#endif
+        
+        // Debug.Log("x: " + input.x + " y: " + input.y);
+
+        transform.rotation = Quaternion.Euler(0, 180, 0);
+        float targetModifier = isGrounded ? 1f : 0.25f;
+
+        speedModifier = Mathf.Lerp(speedModifier, targetModifier, Time.deltaTime * 2);
+        float move = input.x / 10 * speedModifier * speed;
+        transform.position = new Vector3(transform.position.x + move, transform.position.y, -10);
+
+        if (isGrounded && jumpButton) {
+            rb.AddForce(jump, ForceMode.Impulse);
+            isGrounded = false;
+            timeSinceJump = 0;
+        }
+        timeSinceJump += Time.deltaTime;
+
+        text.GetComponent<Text>().text = input.x.ToString() + "\n" + speedModifier + "\n" + move;
+    }
+    void OnCollisionStay() {
+        if (timeSinceJump > 0.1f) {
+            isGrounded = true;
+        }
+    }
+}
