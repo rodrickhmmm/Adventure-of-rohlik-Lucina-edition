@@ -71,7 +71,7 @@ LightmapSettings:
     m_FinalGatherFiltering: 1
     m_FinalGatherRayCount: 256
     m_ReflectionCompression: 2
-    m_MixedBakeMode: 3
+    m_MixedBakeMode: 1
     m_BakeBackend: 0
     m_PVRSampling: 1
     m_PVRDirectSampleCount: 64
@@ -89,7 +89,7 @@ LightmapSettings:
     m_PVRFilteringAtrousPositionSigmaIndirect: 2
     m_PVRFilteringAtrousPositionSigmaAO: 1
   m_LightingDataAsset: {fileID: 0}
-  m_ShadowMaskMode: 2
+  m_ShadowMaskMode: 0
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -110,6 +110,46 @@ NavMeshSettings:
     tileSize: 256
     accuratePlacement: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &470454785
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 470454787}
+  - component: {fileID: 470454786}
+  m_Layer: 0
+  m_Name: FPSLIMITER
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &470454786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 470454785}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db4382276b06cdc43ba6b31a1e44f008, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!4 &470454787
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 470454785}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.8741372, y: 1.6621804, z: 1.0939445}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &503363208
 Prefab:
   m_ObjectHideFlags: 0
@@ -1055,6 +1095,7 @@ GameObject:
   - component: {fileID: 891841478}
   - component: {fileID: 891841477}
   - component: {fileID: 891841476}
+  - component: {fileID: 891841481}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1091,8 +1132,8 @@ Camera:
   m_GameObject: {fileID: 891841475}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0
@@ -1101,7 +1142,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 60
+  field of view: 33.3
   depth of view: 0.5
   depth level: 5
   orthographic: 0
@@ -1127,13 +1168,25 @@ Transform:
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 891841475}
-  m_LocalRotation: {x: 0, y: 0.98768836, z: -0.1564345, w: 0}
-  m_LocalPosition: {x: -3.4, y: 3.69, z: 8.04}
+  m_LocalRotation: {x: -0.000000009800081, y: 0.9986295, z: -0.052335896, w: -0.00000018699687}
+  m_LocalPosition: {x: -5.2530003, y: 2.38, z: 8.47}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 0
-  m_LocalEulerAnglesHint: {x: 18, y: 180, z: 0}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 6, y: 180.00002, z: 0}
+--- !u!114 &891841481
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 891841475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dde91c52ec385e4481a9cd40c457d52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rohlik: {fileID: 1782887913}
 --- !u!1 &915186977
 GameObject:
   m_ObjectHideFlags: 0
@@ -1148,7 +1201,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 4294967295
   m_IsActive: 1
 --- !u!108 &915186978
 Light:
@@ -1197,7 +1250,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 1
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 62.196003, y: -235.41899, z: 7.6180005}
 --- !u!1001 &1462230212
 Prefab:
@@ -1283,7 +1336,7 @@ MonoBehaviour:
   isGrounded: 1
   timeSinceJump: 0
   speedModifier: 1
-  speed: 2.4
+  speed: -2.4
   text: {fileID: 0}
   zAxis: 0
 --- !u!65 &1782887916
@@ -1296,7 +1349,7 @@ BoxCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Size: {x: 0.02, y: 0.02, z: 0.003}
+  m_Size: {x: 0.013, y: 0.016, z: 0.003}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!54 &1782887917
 Rigidbody:
