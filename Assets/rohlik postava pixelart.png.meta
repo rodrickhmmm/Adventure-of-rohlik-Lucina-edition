@@ -1,6 +1,6 @@
 fileFormatVersion: 2
-guid: be0daa0cd63e70e46926bf0ae51d1451
-timeCreated: 1723941011
+guid: 4fa10e87990dfe343912d258d7a3dcd8
+timeCreated: 1723999005
 licenseType: Pro
 TextureImporter:
   fileIDToRecycleName: {}
@@ -49,7 +49,15 @@ TextureImporter:
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
-  platformSettings: []
+  platformSettings:
+  - buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
   spriteSheet:
     serializedVersion: 2
     sprites: []

@@ -7,12 +7,13 @@ public class PlayerPhysics : MonoBehaviour {
 
     Rigidbody rb;
     [SerializeField] Vector3 jump;
-    [SerializeField] bool isGrounded = true;
+    [SerializeField] public bool isGrounded = true;
     [SerializeField] float timeSinceJump = 0f;
     [SerializeField] float speedModifier = 1f;
     [SerializeField] float speed;
     [SerializeField] GameObject text;
     [SerializeField] float zAxis;
+    public float move;
 
     // Use this for initialization
     void Start() {
@@ -43,7 +44,7 @@ public class PlayerPhysics : MonoBehaviour {
         float targetModifier = isGrounded ? 1f : 0.25f;
 
         speedModifier = Mathf.Lerp(speedModifier, targetModifier, Time.deltaTime * 2);
-        float move = input.x / 10 * speedModifier * speed;
+        move = input.x / 10 * speedModifier * speed;
         transform.position = new Vector3(transform.position.x + move, transform.position.y, zAxis);
 
         if (isGrounded && jumpButton) {

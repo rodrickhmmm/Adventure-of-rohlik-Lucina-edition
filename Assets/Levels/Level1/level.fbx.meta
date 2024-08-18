@@ -197,6 +197,16 @@ ModelImporter:
     100378: Rohlik.095
     100380: Rohlik.096
     100382: Plane.001
+    100384: Camera
+    100386: Kaizerka
+    100388: Light
+    100390: Plane.002
+    100392: Plane.003
+    100394: Plane.004
+    100396: Plane.005
+    100398: Rohlik
+    100400: Spawn kaizerka
+    100402: Spawn rohlik
     400000: Cylinder
     400002: Cylinder.001
     400004: Cylinder.002
@@ -389,6 +399,16 @@ ModelImporter:
     400378: Rohlik.095
     400380: Rohlik.096
     400382: Plane.001
+    400384: Camera
+    400386: Kaizerka
+    400388: Light
+    400390: Plane.002
+    400392: Plane.003
+    400394: Plane.004
+    400396: Plane.005
+    400398: Rohlik
+    400400: Spawn kaizerka
+    400402: Spawn rohlik
     2300000: Cylinder
     2300002: Cylinder.001
     2300004: Cylinder.002
@@ -577,6 +597,14 @@ ModelImporter:
     2300370: Rohlik.095
     2300372: Rohlik.096
     2300374: Plane.001
+    2300376: Kaizerka
+    2300378: Plane.002
+    2300380: Plane.003
+    2300382: Plane.004
+    2300384: Plane.005
+    2300386: Rohlik
+    2300388: Spawn kaizerka
+    2300390: Spawn rohlik
     3300000: Cylinder
     3300002: Cylinder.001
     3300004: Cylinder.002
@@ -765,6 +793,14 @@ ModelImporter:
     3300370: Rohlik.095
     3300372: Rohlik.096
     3300374: Plane.001
+    3300376: Kaizerka
+    3300378: Plane.002
+    3300380: Plane.003
+    3300382: Plane.004
+    3300384: Plane.005
+    3300386: Rohlik
+    3300388: Spawn kaizerka
+    3300390: Spawn rohlik
     4300000: Plane
     4300002: Regal rohliky
     4300004: Regal kaiserky
@@ -781,6 +817,10 @@ ModelImporter:
     4300026: Regal vzadu
     4300028: Plane.006
     4300030: Plane.001
+    4300032: Rohlik
+    4300034: Spawn rohlik
+    4300036: Spawn kaizerka
+    4300038: Plane.002
   materials:
     importMaterials: 1
     materialName: 0
