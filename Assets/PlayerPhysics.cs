@@ -12,6 +12,7 @@ public class PlayerPhysics : MonoBehaviour {
     [SerializeField] float speedModifier = 1f;
     [SerializeField] float speed;
     [SerializeField] GameObject text;
+    [SerializeField] float zAxis;
 
     // Use this for initialization
     void Start() {
@@ -32,15 +33,18 @@ public class PlayerPhysics : MonoBehaviour {
         input = new Vector2(Input.GetAxis("Horizontal"), Input.GetAxis("Vertical"));
         jumpButton = Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W);
 #endif
-        
+
         // Debug.Log("x: " + input.x + " y: " + input.y);
 
-        transform.rotation = Quaternion.Euler(0, 180, 0);
+        float rotationY = transform.rotation.y % 360;
+        if (rotationY < 90) rotationY = 0;
+        else rotationY = 180;
+        transform.rotation = Quaternion.Euler(0, rotationY, 0);
         float targetModifier = isGrounded ? 1f : 0.25f;
 
         speedModifier = Mathf.Lerp(speedModifier, targetModifier, Time.deltaTime * 2);
         float move = input.x / 10 * speedModifier * speed;
-        transform.position = new Vector3(transform.position.x + move, transform.position.y, -10);
+        transform.position = new Vector3(transform.position.x + move, transform.position.y, zAxis);
 
         if (isGrounded && jumpButton) {
             rb.AddForce(jump, ForceMode.Impulse);
