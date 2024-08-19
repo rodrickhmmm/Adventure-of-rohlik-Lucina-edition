@@ -3,7 +3,7 @@
 // - no specular
 // - no emission
 
-Shader "Simple" {
+Shader "N3DS/Simple" {
 Properties {
 	_MainTex ("Base (RGB)", 2D) = "white" {}
 	//_BumpMap("Normal (RGB)", 2D) = "bump" {}

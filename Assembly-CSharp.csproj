@@ -49,7 +49,6 @@
      <Compile Include="Assets\EnemyDetection.cs" />
      <Compile Include="Assets\FPSLIMITER.cs" />
      <Compile Include="Assets\FollowRohlik.cs" />
-     <Compile Include="Assets\LightmapExample\Rotate.cs" />
      <Compile Include="Assets\PlayerPhysics.cs" />
      <Compile Include="Assets\SpriteManager.cs" />
      <Compile Include="Assets\TitleScreen\Credits.cs" />
@@ -96,6 +95,7 @@
      <None Include="Assets\shaders\VertexLit Specular alpha gpt4.shader" />
      <None Include="Assets\shaders\Simple RimLit.shader" />
      <None Include="Assets\shaders\SimpleLightmap.shader" />
+     <None Include="Assets\shaders\SimpleAlpha.shader" />
      <None Include="Assets\shaders\VegetationGrassNoVertex.shader" />
      <None Include="Assets\shaders\PulsarIlluminationBrightPosition.shader" />
      <None Include="Assets\shaders\ShinyGhostTexturedPlayer.shader" />
@@ -118,7 +118,6 @@
      <None Include="Assets\shaders\SelfIlluminationLit.shader" />
      <None Include="Assets\shaders\Simple.shader" />
      <None Include="Assets\shaders\OutlineShader.shader" />
-     <None Include="Assets\LightmapExample\Simple.shader" />
  <Reference Include="UnityEngine.UI">
  <HintPath>C:/Programy/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll</HintPath>
  </Reference>
