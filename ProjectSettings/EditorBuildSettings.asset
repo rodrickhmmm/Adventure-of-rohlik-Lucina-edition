@@ -12,10 +12,10 @@ EditorBuildSettings:
     path: Assets/TitleScreen/Title.unity
     guid: 29c4bf21e2e505640bdfd00d31a69c9c
   - enabled: 1
-    path: Assets/Levels/Level1/scene.unity
+    path: Assets/Levels/Level1/level1.unity
     guid: ebc5b1bcf1e940841b0bb4b2357c9a23
   - enabled: 0
-    path: Assets/LightmapExample/Scene.unity
+    path: 
     guid: 04b282735f4d33446934f9782164b47c
   - enabled: 0
     path: Assets/demo.unity

@@ -1,4 +1,2 @@
 Base path: C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data
 Cmd: initializeCompiler
-Cmd: compileSnippet
-  api=16 type=1 insize=876 outsize=0 kw=SHADOWS_DEPTH pd=UNITY_ENABLE_REFLECTION_BUFFERS UNITY_NO_SCREENSPACE_SHADOWS UNITY_PBS_USE_BRDF3 UNITY_COLORSPACE_GAMMA ok=1

@@ -49,6 +49,7 @@
      <Compile Include="Assets\EnemyDetection.cs" />
      <Compile Include="Assets\FPSLIMITER.cs" />
      <Compile Include="Assets\FollowRohlik.cs" />
+     <Compile Include="Assets\PecivoManager.cs" />
      <Compile Include="Assets\PlayerPhysics.cs" />
      <Compile Include="Assets\SpriteManager.cs" />
      <Compile Include="Assets\TitleScreen\Credits.cs" />
