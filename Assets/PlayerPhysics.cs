@@ -32,7 +32,7 @@ public class PlayerPhysics : MonoBehaviour {
 
 #else
         input = new Vector2(Input.GetAxis("Horizontal"), Input.GetAxis("Vertical"));
-        jumpButton = Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W);
+        jumpButton = Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W) || Input.GetKeyDown(KeyCode.Space);
 #endif
 
         // Debug.Log("x: " + input.x + " y: " + input.y);
