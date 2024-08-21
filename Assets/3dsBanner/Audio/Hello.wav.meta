@@ -1,6 +1,6 @@
 fileFormatVersion: 2
 guid: 98f37f10b72e8f54aa75f7e9f9267d2c
-timeCreated: 1434682550
+timeCreated: 1724216432
 licenseType: Pro
 AudioImporter:
   serializedVersion: 6
@@ -13,6 +13,7 @@ AudioImporter:
     conversionMode: 0
   platformSettingOverrides: {}
   forceToMono: 0
+  normalize: 1
   preloadAudioData: 1
   loadInBackground: 0
   3D: 1

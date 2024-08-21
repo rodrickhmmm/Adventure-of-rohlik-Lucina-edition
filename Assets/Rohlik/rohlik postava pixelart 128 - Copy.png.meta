@@ -68,7 +68,7 @@ TextureImporter:
     overridden: 0
   - buildTarget: Nintendo 3DS
     maxTextureSize: 2048
-    textureFormat: 13
+    textureFormat: 61
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0

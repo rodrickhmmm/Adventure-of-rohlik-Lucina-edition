@@ -56,14 +56,14 @@ LightmapSettings:
   m_LightmapEditorSettings:
     serializedVersion: 8
     m_Resolution: 2
-    m_BakeResolution: 60
-    m_TextureWidth: 512
+    m_BakeResolution: 15
+    m_TextureWidth: 128
     m_TextureHeight: 1024
     m_AO: 1
     m_AOMaxDistance: 1
     m_CompAOExponent: 2
     m_CompAOExponentDirect: 1
-    m_Padding: 5
+    m_Padding: 2
     m_LightmapParameters: {fileID: 15200, guid: 0000000000000000f000000000000000,
       type: 0}
     m_LightmapsBakeMode: 0
@@ -75,8 +75,8 @@ LightmapSettings:
     m_MixedBakeMode: 0
     m_BakeBackend: 1
     m_PVRSampling: 1
-    m_PVRDirectSampleCount: 128
-    m_PVRSampleCount: 128
+    m_PVRDirectSampleCount: 512
+    m_PVRSampleCount: 512
     m_PVRBounces: 4
     m_PVRFilterTypeDirect: 1
     m_PVRFilterTypeIndirect: 1
@@ -326,7 +326,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 20, y: 0}
+  m_SizeDelta: {x: 19, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &348451583
 MonoBehaviour:
@@ -376,8 +376,8 @@ MonoBehaviour:
   timeSinceLastChange: 0
   image: {fileID: 0}
   sprites:
-  - {fileID: 21300000, guid: 248d2c56acab4644f87c763855ffd1cf, type: 3}
-  - {fileID: 21300002, guid: 248d2c56acab4644f87c763855ffd1cf, type: 3}
+  - {fileID: 21300000, guid: 32557ce52918a9c468e391de89127f38, type: 3}
+  - {fileID: 21300002, guid: 32557ce52918a9c468e391de89127f38, type: 3}
   currentSpriteIndex: 0
 --- !u!1 &414926513
 GameObject:
@@ -1914,15 +1914,15 @@ Prefab:
       objectReference: {fileID: 2100000, guid: 3194dea7daed34640af889e4a3345dfd, type: 2}
     - target: {fileID: 2300492, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
       propertyPath: m_ScaleInLightmap
-      value: 0.5
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 2300488, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
       propertyPath: m_ScaleInLightmap
-      value: 0.5
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 2300490, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
       propertyPath: m_ScaleInLightmap
-      value: 0.6
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 2300174, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3394,7 +3394,7 @@ Prefab:
       objectReference: {fileID: 0}
     - target: {fileID: 2300494, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
       propertyPath: m_ScaleInLightmap
-      value: 0.5
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 2300486, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
       propertyPath: m_ScaleInLightmap
@@ -4382,8 +4382,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   rohlicek: {fileID: 1782887913}
-  zacatekLevelu: 35
-  konecLevelu: -5
+  zacatekLevelu: -5
+  konecLevelu: 35
   slider: {fileID: 0}
 --- !u!1 &1050131195 stripped
 GameObject:
