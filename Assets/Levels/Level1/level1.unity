@@ -4141,6 +4141,18 @@ Prefab:
       propertyPath: m_Layer
       value: 9
       objectReference: {fileID: 0}
+    - target: {fileID: 400182, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.0469
+      objectReference: {fileID: 0}
+    - target: {fileID: 400182, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00057
+      objectReference: {fileID: 0}
+    - target: {fileID: 400182, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.00106
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
   m_IsPrefabParent: 0
@@ -4635,7 +4647,7 @@ Prefab:
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c561fe1220b457f419fe2d1c6c99993c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.61
+      value: 1.353
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: c561fe1220b457f419fe2d1c6c99993c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5337,7 +5349,7 @@ Transform:
   m_PrefabInternal: {fileID: 0}
   m_GameObject: {fileID: 2114682028}
   m_LocalRotation: {x: -0.000000009800081, y: 0.9986295, z: -0.052335896, w: -0.00000018699687}
-  m_LocalPosition: {x: -4.5, y: 2.01, z: 8.47}
+  m_LocalPosition: {x: -5, y: 1.753, z: 8.47}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
