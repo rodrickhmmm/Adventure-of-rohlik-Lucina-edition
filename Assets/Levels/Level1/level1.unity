@@ -4280,7 +4280,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Old3DSOnly: 0
-  LODDistance: 0.1413
+  LODDistance: 0.1341
   AddLODToThis: 0
   thisLODDistance: 0
   thisOld3DSOnly: 0
@@ -5001,7 +5001,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Old3DSOnly: 0
-  LODDistance: 0.1413
+  LODDistance: 0.1341
   AddLODToThis: 0
   thisLODDistance: 0
   thisOld3DSOnly: 0

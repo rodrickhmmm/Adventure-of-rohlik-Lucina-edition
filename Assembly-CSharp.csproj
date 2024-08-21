@@ -6,7 +6,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{9D4A0EB3-AB8C-EAC2-4F68-9800F9B354C3}</ProjectGuid>
+    <ProjectGuid>{1AC3CF9F-11CF-4DBB-97E8-B95ABC29450C}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -39,28 +39,32 @@
     <Reference Include="System.Runtime.Serialization" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="UnityEngine">
-      <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/PlaybackEngines/N3DS/Tools/UnityEngine.dll</HintPath>
+      <HintPath>C:/programy/unity/Editor/Data/PlaybackEngines/N3DS/Tools/UnityEngine.dll</HintPath>
     </Reference>
     <Reference Include="UnityEditor">
-      <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/Managed/UnityEditor.dll</HintPath>
+      <HintPath>C:/programy/unity/Editor/Data/Managed/UnityEditor.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
      <Compile Include="Assets\EnemyDetection.cs" />
      <Compile Include="Assets\FPSLIMITER.cs" />
      <Compile Include="Assets\FollowRohlik.cs" />
+     <Compile Include="Assets\LODAdder.cs" />
+     <Compile Include="Assets\LevelProgressBar.cs" />
+     <Compile Include="Assets\LevelProgressBarAnimatedHandle.cs" />
+     <Compile Include="Assets\Levels\TitleScreen\Credits.cs" />
+     <Compile Include="Assets\Levels\TitleScreen\FpsCounter.cs" />
+     <Compile Include="Assets\Levels\TitleScreen\MainMenu.cs" />
      <Compile Include="Assets\PecivoManager.cs" />
      <Compile Include="Assets\PlayerPhysics.cs" />
      <Compile Include="Assets\SpriteManager.cs" />
-     <Compile Include="Assets\TitleScreen\Credits.cs" />
-     <Compile Include="Assets\TitleScreen\FpsCounter.cs" />
-     <Compile Include="Assets\TitleScreen\MainMenu.cs" />
      <Compile Include="Assets\TitleScreenActivator.cs" />
      <Compile Include="Assets\load.cs" />
      <Compile Include="Assets\musicmanager.cs" />
      <Compile Include="Assets\rotate.cs" />
      <Compile Include="Assets\rotatetlust.cs" />
      <None Include="Assets\shaders\Terrain3Layer.shader" />
+     <None Include="Assets\shaders\Simple Color.shader" />
      <None Include="Assets\shaders\self ilumiation.shader" />
      <None Include="Assets\shaders\VegetationWindyGrass.shader" />
      <None Include="Assets\shaders\VegetationLeaves.shader" />
@@ -120,25 +124,25 @@
      <None Include="Assets\shaders\Simple.shader" />
      <None Include="Assets\shaders\OutlineShader.shader" />
  <Reference Include="UnityEngine.UI">
- <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll</HintPath>
+ <HintPath>C:/Programy/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.Networking">
- <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll</HintPath>
+ <HintPath>C:/Programy/Unity/Editor/Data/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.TestRunner">
- <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/UnityEngine.TestRunner.dll</HintPath>
+ <HintPath>C:/Programy/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/UnityEngine.TestRunner.dll</HintPath>
  </Reference>
  <Reference Include="nunit.framework">
- <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/net35/unity-custom/nunit.framework.dll</HintPath>
+ <HintPath>C:/Programy/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/net35/unity-custom/nunit.framework.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.Analytics">
- <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/UnityAnalytics/UnityEngine.Analytics.dll</HintPath>
+ <HintPath>C:/Programy/Unity/Editor/Data/UnityExtensions/Unity/UnityAnalytics/UnityEngine.Analytics.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.HoloLens">
- <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/UnityHoloLens/RuntimeEditor/UnityEngine.HoloLens.dll</HintPath>
+ <HintPath>C:/Programy/Unity/Editor/Data/UnityExtensions/Unity/UnityHoloLens/RuntimeEditor/UnityEngine.HoloLens.dll</HintPath>
  </Reference>
  <Reference Include="UnityEngine.VR">
- <HintPath>C:/Users/Rodrick/Downloads/Unity2017-3DS-SDK/Unity/Editor/Data/UnityExtensions/Unity/UnityVR/RuntimeEditor/UnityEngine.VR.dll</HintPath>
+ <HintPath>C:/Programy/Unity/Editor/Data/UnityExtensions/Unity/UnityVR/RuntimeEditor/UnityEngine.VR.dll</HintPath>
  </Reference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
