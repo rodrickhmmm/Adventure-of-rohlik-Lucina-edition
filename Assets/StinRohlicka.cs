@@ -32,7 +32,7 @@ public class StinRohlicka : MonoBehaviour {
 		RaycastHit hit;
 		if(Physics.Raycast(transform.position, Vector3.down, out hit)) {
 			distance = Vector3.Distance(transform.position, hit.point) - 0.3749f;
-			Debug.Log("distance: " + distance);
+			//Debug.Log("distance: " + distance);
 			//set the position of the shadow
 			stin.transform.position = hit.point + new Vector3(xOffsetWithHeight * distance, 0.1f, zOffsetWithHeight * distance);
 			//set the scale of the shadow

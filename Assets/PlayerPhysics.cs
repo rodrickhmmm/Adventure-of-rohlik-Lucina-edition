@@ -44,7 +44,7 @@ public class PlayerPhysics : MonoBehaviour {
         float targetModifier = isGrounded ? 1f : 0.25f;
 
         speedModifier = Mathf.Lerp(speedModifier, targetModifier, Time.deltaTime * 2);
-        move = input.x / 10 * speedModifier * speed;
+        move = input.x / 10 * speedModifier * speed * Time.deltaTime;
         transform.position = new Vector3(transform.position.x + move, transform.position.y, zAxis);
 
         if (isGrounded && jumpButton) {
