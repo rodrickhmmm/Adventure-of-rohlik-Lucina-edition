@@ -43,7 +43,7 @@ RenderSettings:
 LightmapSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 9
-  m_GIWorkflowMode: 1
+  m_GIWorkflowMode: 0
   m_GISettings:
     serializedVersion: 2
     m_BounceScale: 1
@@ -4044,6 +4044,14 @@ Prefab:
       propertyPath: m_ScaleInLightmap
       value: 0.5
       objectReference: {fileID: 0}
+    - target: {fileID: 400188, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.413
+      objectReference: {fileID: 0}
+    - target: {fileID: 400188, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 90.24468
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
   m_IsPrefabParent: 0
@@ -4392,11 +4400,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b43e0b8ece686fb458c89fdeb8e0af9c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  kolikrohliku: 1
-  zkolika: 3
+  kolikrohliku: 5
+  zkolika: 9
   text: {fileID: 1523127821}
   addLOD: 1
-  distanceLOD: 0.145
+  distanceLOD: 0.11
   debugSimulateOld3DS: 1
 --- !u!1 &1182875647 stripped
 GameObject:
@@ -5188,7 +5196,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 30
-  field of view: 20.2
+  field of view: 21.1
   depth of view: 0.5
   depth level: 5
   orthographic: 0
