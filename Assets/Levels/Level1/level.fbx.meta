@@ -312,6 +312,11 @@ ModelImporter:
     100608: Salatt.001
     100610: Salatt.002
     100612: Salatt.003
+    100614: Prerendered Kaiserky
+    100616: Prerendered Rohliky
+    100618: Sun
+    100620: KaiserkyHolder
+    100622: RohlikHolder
     400000: Cylinder
     400002: Cylinder.001
     400004: Cylinder.002
@@ -619,6 +624,11 @@ ModelImporter:
     400608: Salatt.001
     400610: Salatt.002
     400612: Salatt.003
+    400614: Prerendered Kaiserky
+    400616: Prerendered Rohliky
+    400618: Sun
+    400620: KaiserkyHolder
+    400622: RohlikHolder
     2300000: Cylinder
     2300002: Cylinder.001
     2300004: Cylinder.002
@@ -916,6 +926,8 @@ ModelImporter:
     2300588: Salatt.001
     2300590: Salatt.002
     2300592: Salatt.003
+    2300594: Prerendered Kaiserky
+    2300596: Prerendered Rohliky
     3300000: Cylinder
     3300002: Cylinder.001
     3300004: Cylinder.002
@@ -1213,6 +1225,8 @@ ModelImporter:
     3300588: Salatt.001
     3300590: Salatt.002
     3300592: Salatt.003
+    3300594: Prerendered Kaiserky
+    3300596: Prerendered Rohliky
     4300000: Plane
     4300002: Regal rohliky
     4300004: Regal kaiserky
@@ -1510,6 +1524,8 @@ ModelImporter:
     4300588: Salatt.002
     4300590: Regal salatt
     4300592: Salatt
+    4300594: Prerendered Kaiserky
+    4300596: Prerendered Rohliky
   materials:
     importMaterials: 1
     materialName: 0

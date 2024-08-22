@@ -1,6 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class PlayerPhysics : MonoBehaviour {
@@ -13,10 +14,12 @@ public class PlayerPhysics : MonoBehaviour {
     [SerializeField] float speed;
     [SerializeField] GameObject text;
     [SerializeField] float zAxis;
+    [SerializeField] float minXPosition;
     public float move;
 
-    // Use this for initialization
-    void Start() {
+
+	// Use this for initialization
+	void Start() {
         rb = GetComponent<Rigidbody>();
 
     }
@@ -45,7 +48,9 @@ public class PlayerPhysics : MonoBehaviour {
 
         speedModifier = Mathf.Lerp(speedModifier, targetModifier, Time.deltaTime * 2);
         move = input.x / 10 * speedModifier * speed * Time.deltaTime;
-        transform.position = new Vector3(transform.position.x + move, transform.position.y, zAxis);
+        float x = transform.position.x + move;
+        if(x < minXPosition) x = minXPosition;
+		transform.position = new Vector3(x, transform.position.y, zAxis);
 
         if (isGrounded && jumpButton) {
             rb.AddForce(jump, ForceMode.Impulse);
@@ -55,7 +60,12 @@ public class PlayerPhysics : MonoBehaviour {
         timeSinceJump += Time.deltaTime;
 
         text.GetComponent<Text>().text = input.x.ToString() + "\n" + speedModifier + "\n" + move;
-    }
+
+        if(transform.position.y < -10) {
+            Load.sceneToLoad = 2;
+            SceneManager.LoadScene(0);
+		}
+	}
     void OnCollisionStay() {
         if (timeSinceJump > 0.1f) {
             isGrounded = true;

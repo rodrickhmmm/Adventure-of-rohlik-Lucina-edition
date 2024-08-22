@@ -15,7 +15,7 @@ public class TobikLODtm : MonoBehaviour {
 
 	void Start () {
 #if !UNITY_N3DS
-		checkevery = UnityEngine.N3DS.Application.isRunningAsExtApplication ? 5 : 15;
+		checkevery = UnityEngine.N3DS.Application.isRunningAsExtApplication ? 5 : 30;
 #else
 		checkevery = 5;
 #endif
