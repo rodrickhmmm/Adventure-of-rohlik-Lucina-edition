@@ -5,8 +5,8 @@ using UnityEngine.UI;
 
 public class Health : MonoBehaviour {
 
-    public int health;
-    private int healthLastFrame = -1;
+    public float health;
+    private float healthLastFrame = -1;
     
     public int numOfHearts;
 
