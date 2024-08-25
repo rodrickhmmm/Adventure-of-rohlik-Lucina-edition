@@ -14,7 +14,7 @@ public class PlayerPhysics : MonoBehaviour {
     [SerializeField] float speed;
     [SerializeField] GameObject text;
     [SerializeField] float zAxis;
-    [SerializeField] float minXPosition;
+    [SerializeField] float minXPosition;    
     public float move;
 
 
@@ -62,7 +62,7 @@ public class PlayerPhysics : MonoBehaviour {
         text.GetComponent<Text>().text = input.x.ToString() + "\n" + speedModifier + "\n" + move;
 
         if(transform.position.y < -10) {
-            Load.sceneToLoad = 2;
+            Load.sceneToLoad = SceneManager.GetActiveScene().buildIndex;
             SceneManager.LoadScene(0);
 		}
 	}

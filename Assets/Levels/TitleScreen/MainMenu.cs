@@ -147,8 +147,10 @@ public class MainMenu : MonoBehaviour {
 				SceneManager.LoadScene("loadscreen");
 				break;
 			case 1:
-				Debug.Log("Tutorial how to backrooms");
-				break;
+                GameObject.Find("Audio Source").GetComponent<AudioSource>().Stop();
+                Load.sceneToLoad = 3;
+                SceneManager.LoadScene("loadscreen");
+                break;
 			case 2:
 				Debug.Log("Nastav");
 				break;
