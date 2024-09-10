@@ -46,13 +46,13 @@
 Chcete-li nainstalovat "Adventure of Rohlik: Lučina Edition" na své 3DS:
 
 1. Ujistěte se, že je vaše 3DS správně nakonfigurováno pro instalaci her třetích stran.
-2. Stáhněte si .cia soubor hry z [stránky s vydáním](link_to_release_page).
+2. Stáhněte si .cia soubor hry z [stránky s vydáním](https://github.com/rodrickhmmm/Adventure-of-rohlik-Lucina-edition/releases/tag/4.4).
 3. Použijte kompatibilní nástroj, jako je FBI, pro instalaci hry na vaše 3DS.
 4. Spusťte hru a ponořte se do světa Rohliku!
 
 Pro **Šukafon Edition** nebo **verzi ve Scratchi**:
-- **Šukafon Edition**: Hrajte přímo na [stránce Gx.Games](link_to_scratch_version).
-- **Verze ve Scratchi**: Hrajte přímo na [stránce Scratch](link_to_scratch_version).
+- **Šukafon Edition**: Hrajte přímo na [stránce Gx.Games](https://gx.games/games/3dlrq5/adventure-of-rohlik-dev-0-3-2-5/).
+- **Verze ve Scratchi**: Hrajte přímo na [stránce Scratch](https://scratch.mit.edu/projects/541579271/).
 
 ## Ovládání
 
