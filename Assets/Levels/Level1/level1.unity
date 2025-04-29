@@ -318,6 +318,29 @@ MonoBehaviour:
   currentDistance: 0
   frame: 0
   checkevery: 15
+--- !u!1 &236173054 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 101078, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+  m_PrefabInternal: {fileID: 609765919}
+--- !u!114 &236173058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 236173054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hideChild: 1
+  childHideDistance: 10
+  childHideApprox: 1
+  hideThis: 1
+  thisHideDistance: 10
+  currentDistance: 0
+  frame: 0
+  checkevery: 15
 --- !u!1001 &280177853
 Prefab:
   m_ObjectHideFlags: 0
@@ -844,7 +867,7 @@ Prefab:
       objectReference: {fileID: 0}
     - target: {fileID: 4067081416427100, guid: f374dddbd5ed83045a3ca01dfafccceb, type: 2}
       propertyPath: m_LocalPosition.y
-      value: 0.286
+      value: 0.244
       objectReference: {fileID: 0}
     - target: {fileID: 4067081416427100, guid: f374dddbd5ed83045a3ca01dfafccceb, type: 2}
       propertyPath: m_LocalPosition.z
@@ -872,11 +895,11 @@ Prefab:
       objectReference: {fileID: 0}
     - target: {fileID: 4067081416427100, guid: f374dddbd5ed83045a3ca01dfafccceb, type: 2}
       propertyPath: m_LocalScale.x
-      value: 60
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 4067081416427100, guid: f374dddbd5ed83045a3ca01dfafccceb, type: 2}
       propertyPath: m_LocalScale.y
-      value: 60
+      value: 50
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: f374dddbd5ed83045a3ca01dfafccceb, type: 2}
@@ -906,7 +929,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 6a19f11d42eca014f8b2049237137980, type: 3}
+  m_audioClip: {fileID: 8300000, guid: a0fdf7baa9ac7114ba1a591c7afa2507, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -7753,10 +7776,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hideChild: 1
-  childHideDistance: 11.2
+  childHideDistance: 10
   childHideApprox: 1
   hideThis: 1
-  thisHideDistance: 11.2
+  thisHideDistance: 10
   currentDistance: 0
   frame: 0
   checkevery: 15
@@ -7778,6 +7801,29 @@ MeshCollider:
   m_InflateMesh: 0
   m_SkinWidth: 0.01
   m_Mesh: {fileID: 4300102, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+--- !u!1 &883413322 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 101100, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+  m_PrefabInternal: {fileID: 609765919}
+--- !u!114 &883413326
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 883413322}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hideChild: 1
+  childHideDistance: 10
+  childHideApprox: 1
+  hideThis: 1
+  thisHideDistance: 10
+  currentDistance: 0
+  frame: 0
+  checkevery: 15
 --- !u!1 &953790229 stripped
 GameObject:
   m_PrefabParentObject: {fileID: 101058, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
@@ -8051,11 +8097,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hideChild: 0
-  childHideDistance: 11.2
+  hideChild: 1
+  childHideDistance: 10
   childHideApprox: 1
   hideThis: 1
-  thisHideDistance: 11.2
+  thisHideDistance: 10
   currentDistance: 0
   frame: 0
   checkevery: 15
@@ -8072,7 +8118,7 @@ Prefab:
       objectReference: {fileID: 0}
     - target: {fileID: 4798311468349788, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
       propertyPath: m_LocalPosition.y
-      value: 0.286
+      value: 0.241
       objectReference: {fileID: 0}
     - target: {fileID: 4798311468349788, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
       propertyPath: m_LocalPosition.z
@@ -8100,11 +8146,11 @@ Prefab:
       objectReference: {fileID: 0}
     - target: {fileID: 4798311468349788, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
       propertyPath: m_LocalScale.x
-      value: 60
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 4798311468349788, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
       propertyPath: m_LocalScale.y
-      value: 60
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 64267050791718956, guid: d371af06847f4af408cfe90d4ed3421d,
         type: 2}
@@ -8114,6 +8160,29 @@ Prefab:
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
   m_IsPrefabParent: 0
+--- !u!1 &1137163502 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 101102, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+  m_PrefabInternal: {fileID: 609765919}
+--- !u!114 &1137163506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1137163502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hideChild: 1
+  childHideDistance: 10
+  childHideApprox: 1
+  hideThis: 1
+  thisHideDistance: 10
+  currentDistance: 0
+  frame: 0
+  checkevery: 15
 --- !u!1 &1148019044 stripped
 GameObject:
   m_PrefabParentObject: {fileID: 100584, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
@@ -8152,11 +8221,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hideChild: 0
-  childHideDistance: 11.2
+  hideChild: 1
+  childHideDistance: 10
   childHideApprox: 1
   hideThis: 1
-  thisHideDistance: 11.2
+  thisHideDistance: 10
   currentDistance: 0
   frame: 0
   checkevery: 15
@@ -8173,7 +8242,7 @@ Prefab:
       objectReference: {fileID: 0}
     - target: {fileID: 4798311468349788, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
       propertyPath: m_LocalPosition.y
-      value: 0.286
+      value: 0.24
       objectReference: {fileID: 0}
     - target: {fileID: 4798311468349788, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
       propertyPath: m_LocalPosition.z
@@ -8201,11 +8270,11 @@ Prefab:
       objectReference: {fileID: 0}
     - target: {fileID: 4798311468349788, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
       propertyPath: m_LocalScale.x
-      value: 60
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 4798311468349788, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
       propertyPath: m_LocalScale.y
-      value: 60
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 64267050791718956, guid: d371af06847f4af408cfe90d4ed3421d,
         type: 2}
@@ -8219,6 +8288,29 @@ Prefab:
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: d371af06847f4af408cfe90d4ed3421d, type: 2}
   m_IsPrefabParent: 0
+--- !u!1 &1318685289 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 101092, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+  m_PrefabInternal: {fileID: 609765919}
+--- !u!114 &1318685290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1318685289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hideChild: 1
+  childHideDistance: 9.4
+  childHideApprox: 1
+  hideThis: 1
+  thisHideDistance: 9.4
+  currentDistance: 0
+  frame: 0
+  checkevery: 15
 --- !u!1 &1338310364 stripped
 GameObject:
   m_PrefabParentObject: {fileID: 100418, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
@@ -8573,7 +8665,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 8
   m_Type: 1
-  m_Color: {r: 1, g: 0.77254903, b: 0.15294118, a: 1}
+  m_Color: {r: 1, g: 0.8262527, b: 0.35294116, a: 1}
   m_Intensity: 0.75
   m_Range: 10
   m_SpotAngle: 30
@@ -8810,6 +8902,75 @@ Prefab:
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 100100000, guid: 595737b2b0843a14798b8cb93ae3d995, type: 2}
   m_IsPrefabParent: 0
+--- !u!1 &1551471760 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 101080, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+  m_PrefabInternal: {fileID: 609765919}
+--- !u!114 &1551471764
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1551471760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hideChild: 1
+  childHideDistance: 10
+  childHideApprox: 1
+  hideThis: 1
+  thisHideDistance: 10
+  currentDistance: 0
+  frame: 0
+  checkevery: 15
+--- !u!1 &1631731822 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 101112, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+  m_PrefabInternal: {fileID: 609765919}
+--- !u!114 &1631731826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1631731822}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hideChild: 1
+  childHideDistance: 10
+  childHideApprox: 1
+  hideThis: 1
+  thisHideDistance: 10
+  currentDistance: 0
+  frame: 0
+  checkevery: 15
+--- !u!1 &1638929364 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 101104, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+  m_PrefabInternal: {fileID: 609765919}
+--- !u!114 &1638929365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1638929364}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hideChild: 1
+  childHideDistance: 9.4
+  childHideApprox: 1
+  hideThis: 1
+  thisHideDistance: 9.4
+  currentDistance: 0
+  frame: 0
+  checkevery: 15
 --- !u!1 &1705648384 stripped
 GameObject:
   m_PrefabParentObject: {fileID: 100478, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
@@ -9025,6 +9186,29 @@ MonoBehaviour:
   childHideApprox: 0
   hideThis: 1
   thisHideDistance: 14.81
+  currentDistance: 0
+  frame: 0
+  checkevery: 15
+--- !u!1 &1902877948 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 101082, guid: 512b0fe5e4187b24e8e1459f3a073701, type: 3}
+  m_PrefabInternal: {fileID: 609765919}
+--- !u!114 &1902877952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1902877948}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7825189ece7a4b243be9100301701801, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hideChild: 1
+  childHideDistance: 10
+  childHideApprox: 1
+  hideThis: 1
+  thisHideDistance: 10
   currentDistance: 0
   frame: 0
   checkevery: 15

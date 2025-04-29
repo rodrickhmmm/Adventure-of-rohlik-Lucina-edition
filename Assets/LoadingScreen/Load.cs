@@ -21,7 +21,7 @@ public class Load : MonoBehaviour {
 		}
 		while(!loadingOperation.isDone) {
 			float progress = loadingOperation.progress; // The operation.progress goes up to 0.9
-			progressTextMesh.text = "Načteno " + progress*100 + "%" + "\n Prosím vyčkej";
+			progressTextMesh.text = "Načteno rohlíků:" + progress*100 + "%" + "\n Prosím vyčkej...";
 			slider.value = progress;
 			Debug.Log(progress);
 			if(progress >= 0.9f) {
