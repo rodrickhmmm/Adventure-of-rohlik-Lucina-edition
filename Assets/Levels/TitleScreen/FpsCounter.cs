@@ -20,7 +20,10 @@ public class FpsCounter : MonoBehaviour {
 	int[] fps_history = new int[fps_history_length];
 	int fps_history_index = 0;
 
+
+	float lastUpdate = 0;
 	void Update () {
+		lastUpdate += Time.deltaTime;
 		float fps = 1.0f / Time.deltaTime;
 		fps_history[fps_history_index] = (int)(fps + 0.5f);
 		fps_history_index = (fps_history_index + 1) % fps_history_length;
@@ -29,6 +32,10 @@ public class FpsCounter : MonoBehaviour {
 			sum += fps_history[i];
 		}
 		int smooth_fps = sum / fps_history_length;
+
+
+		if (lastUpdate < 1) return;
+		lastUpdate = 0;
 
 		//check if running on Windows in editor or not
 #if UNITY_EDITOR
