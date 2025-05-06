@@ -1,4 +1,4 @@
 sceneSetups:
-- path: Assets/Levels/Level1/level1.unity
+- path: Assets/Levels/TitleScreen/Title.unity
   isLoaded: 1
   isActive: 1

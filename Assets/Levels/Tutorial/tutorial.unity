@@ -2430,7 +2430,7 @@ Light:
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
   m_ShadowRadius: 5
-  m_ShadowAngle: 4
+  m_ShadowAngle: 86
 --- !u!4 &1506542908
 Transform:
   m_ObjectHideFlags: 0
