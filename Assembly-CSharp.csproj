@@ -49,6 +49,7 @@
      <Compile Include="Assets\EnemyDetection.cs" />
      <Compile Include="Assets\FPSLIMITER.cs" />
      <Compile Include="Assets\FollowRohlik.cs" />
+     <Compile Include="Assets\FpsShower.cs" />
      <Compile Include="Assets\LODAdder.cs" />
      <Compile Include="Assets\LevelProgressBar.cs" />
      <Compile Include="Assets\LevelProgressBarAnimatedHandle.cs" />
