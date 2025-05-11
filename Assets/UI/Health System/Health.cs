@@ -2,8 +2,15 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using UnityEngine;
+using System.Collections;
 
 public class Health : MonoBehaviour {
+
+    [SerializeField] List<GameObject> GameOverScreen;
+    [SerializeField] int Duration;
+
 
     public float health;
     private float healthLastFrame = -1;
@@ -16,6 +23,12 @@ public class Health : MonoBehaviour {
 
     int frame = 0;
     int updateEvery = 10;
+
+    void Start() {
+        foreach (var gameObject in GameOverScreen) {
+            gameObject.SetActive(false);
+        }
+    }
     void Update() {
         frame++;
         if(frame != updateEvery) {
@@ -27,7 +40,22 @@ public class Health : MonoBehaviour {
             healthLastFrame = health;
             UpdateHearts();
         }
+
+        if (health == 0) {
+            StartCoroutine(GameOver());
+        }
     }
+
+    IEnumerator GameOver() {
+        GameObject.Find("Audio Source").GetComponent<AudioSource>().Stop();
+        foreach (var gameObject in GameOverScreen) {
+        gameObject.SetActive(true);
+    }
+        yield return new WaitForSeconds(Duration);
+        Load.sceneToLoad = 1;
+        SceneManager.LoadScene("loadscreen");
+    }
+
     void UpdateHearts(){
         if (health > numOfHearts) { 
             health = numOfHearts;
@@ -47,6 +75,6 @@ public class Health : MonoBehaviour {
             else {
                 hearts[i].enabled = false;
             }
-            }
+            } 
         }
     }
