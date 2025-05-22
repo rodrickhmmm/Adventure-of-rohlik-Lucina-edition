@@ -58,6 +58,7 @@
      <Compile Include="Assets\Levels\TitleScreen\MainMenu.cs" />
      <Compile Include="Assets\LoadingScreen\Load.cs" />
      <Compile Include="Assets\LodEnabler.cs" />
+     <Compile Include="Assets\MainMenuTlacitko.cs" />
      <Compile Include="Assets\ModelOnNew.cs" />
      <Compile Include="Assets\PecivoManager.cs" />
      <Compile Include="Assets\PlayerPhysics.cs" />

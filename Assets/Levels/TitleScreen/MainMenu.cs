@@ -161,7 +161,8 @@ public class MainMenu : MonoBehaviour {
 				break;
 			case 4:
 				Debug.Log("Zavrit");
-				break;
+                Application.Quit();
+                break;
 		}
 	}
 }
