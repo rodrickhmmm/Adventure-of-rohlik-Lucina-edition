@@ -714,7 +714,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 114, y: -93}
+  m_AnchoredPosition: {x: 114, y: -91.2}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &219884862
@@ -738,7 +738,7 @@ MonoBehaviour:
       Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
   m_FontData:
     m_Font: {fileID: 12800000, guid: dd6d69d36f3b1124cbac064e84089026, type: 3}
-    m_FontSize: 15
+    m_FontSize: 11
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 1
@@ -2931,7 +2931,7 @@ Prefab:
     - target: {fileID: 224791023464029050, guid: 9690bcbbc85390248bb468d197ca11f2,
         type: 2}
       propertyPath: m_AnchoredPosition.y
-      value: -97.6
+      value: -94.9
       objectReference: {fileID: 0}
     - target: {fileID: 224791023464029050, guid: 9690bcbbc85390248bb468d197ca11f2,
         type: 2}
@@ -2996,12 +2996,12 @@ Prefab:
     - target: {fileID: 114115493072921304, guid: 9690bcbbc85390248bb468d197ca11f2,
         type: 2}
       propertyPath: m_FontData.m_FontSize
-      value: 13
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 114115493072921304, guid: 9690bcbbc85390248bb468d197ca11f2,
         type: 2}
       propertyPath: m_FontData.m_MinSize
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 114115493072921304, guid: 9690bcbbc85390248bb468d197ca11f2,
         type: 2}
