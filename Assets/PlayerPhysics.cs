@@ -26,7 +26,9 @@ public class PlayerPhysics : MonoBehaviour {
 
     // Update is called once per frame
     void Update() {
-        Vector2 input = new Vector2();
+        if(PauseStatus.gameIsPaused) return;
+
+		Vector2 input = new Vector2();
         bool jumpButton = false;
 #if UNITY_N3DS && !UNITY_EDITOR
         UnityEngine.Debug.Log("N3DS");

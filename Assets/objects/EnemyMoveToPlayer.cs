@@ -20,7 +20,7 @@ public class EnemyMoveToPlayer : MonoBehaviour {
 			//get the player position
 			Vector3 playerPos = GameObject.Find("Player").transform.position;
 			//move towards the player
-			Vector3 babkaVector = Vector3.MoveTowards(transform.position, playerPos, 0.06f);
+			Vector3 babkaVector = Vector3.MoveTowards(transform.position, playerPos, 0.03f);
 			babkaVector.y = transform.position.y;
 			transform.position = babkaVector;
 

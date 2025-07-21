@@ -13,7 +13,7 @@ public class Credits : MonoBehaviour {
 		active = true;
 
 		if(!bottomScreen) {
-			GetComponent<RectTransform>().position = new Vector3(GetComponent<RectTransform>().position.x, -590, GetComponent<RectTransform>().position.z);
+			GetComponent<RectTransform>().position = new Vector3(GetComponent<RectTransform>().position.x, -590 + 200, GetComponent<RectTransform>().position.z);
 			TextManager.SetActive(false);
 			foreach(GameObject logo in logosToHide) {
 				logo.SetActive(false);
@@ -21,7 +21,7 @@ public class Credits : MonoBehaviour {
 			Debug.LogWarning("TextManager.active = false");
 		}
 		else {
-			GetComponent<RectTransform>().position = new Vector3(GetComponent<RectTransform>().position.x, -320, GetComponent<RectTransform>().position.z);
+			GetComponent<RectTransform>().position = new Vector3(GetComponent<RectTransform>().position.x, -320 + 200, GetComponent<RectTransform>().position.z);
 		}
 	}
 	void endCredits() {
@@ -56,7 +56,7 @@ public class Credits : MonoBehaviour {
 				endCredits();
 			}
 
-			if(GetComponent<RectTransform>().position.y > 520) {
+			if(GetComponent<RectTransform>().position.y > 520 + 200) {
 				Debug.Log("ending credits, end reached");
 				endCredits();
 			}

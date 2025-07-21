@@ -5,7 +5,7 @@ licenseType: Pro
 TrueTypeFontImporter:
   serializedVersion: 4
   fontSize: 20
-  forceTextureCase: 0
+  forceTextureCase: 3
   characterSpacing: 0
   characterPadding: 1
   includeFontData: 1
@@ -13,7 +13,7 @@ TrueTypeFontImporter:
   fontNames:
   - Adventure
   fallbackFontReferences: []
-  customCharacters: Editon
+  customCharacters: "LEVG 0125UTIKANZSPRMD\xCD\xC1\u010CHOC\u0158BF@"
   fontRenderingMode: 1
   ascentCalculationMode: 1
   useLegacyBoundsCalculation: 0

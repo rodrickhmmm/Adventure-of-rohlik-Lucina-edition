@@ -777,6 +777,25 @@ ModelImporter:
     101538: Salatt.018
     101540: Salatt.019
     101542: Stena.001
+    101544: Stena.002
+    101546: Stena.003
+    101548: Stena.004
+    101550: Stena.005
+    101552: Stena.006
+    101554: Stena.007
+    101556: Stena.008
+    101558: Stena.009
+    101560: Podlaha bok.002
+    101562: Podlaha bok.003
+    101564: Podlaha bok.004
+    101566: Podlaha bok.005
+    101568: Podlaha bok.006
+    101570: Podlaha bok.007
+    101572: Podlaha bok.008
+    101574: Podlaha bok.009
+    101576: sklo
+    101578: sklo.001
+    101580: sklo.002
     400000: Cylinder
     400002: Cylinder.001
     400004: Cylinder.002
@@ -1549,6 +1568,25 @@ ModelImporter:
     401538: Salatt.018
     401540: Salatt.019
     401542: Stena.001
+    401544: Stena.002
+    401546: Stena.003
+    401548: Stena.004
+    401550: Stena.005
+    401552: Stena.006
+    401554: Stena.007
+    401556: Stena.008
+    401558: Stena.009
+    401560: Podlaha bok.002
+    401562: Podlaha bok.003
+    401564: Podlaha bok.004
+    401566: Podlaha bok.005
+    401568: Podlaha bok.006
+    401570: Podlaha bok.007
+    401572: Podlaha bok.008
+    401574: Podlaha bok.009
+    401576: sklo
+    401578: sklo.001
+    401580: sklo.002
     2300000: Cylinder
     2300002: Cylinder.001
     2300004: Cylinder.002
@@ -2300,6 +2338,25 @@ ModelImporter:
     2301496: Salatt.018
     2301498: Salatt.019
     2301500: Stena.001
+    2301502: Stena.002
+    2301504: Stena.003
+    2301506: Stena.004
+    2301508: Stena.005
+    2301510: Stena.006
+    2301512: Stena.007
+    2301514: Stena.008
+    2301516: Stena.009
+    2301518: Podlaha bok.002
+    2301520: Podlaha bok.003
+    2301522: Podlaha bok.004
+    2301524: Podlaha bok.005
+    2301526: Podlaha bok.006
+    2301528: Podlaha bok.007
+    2301530: Podlaha bok.008
+    2301532: Podlaha bok.009
+    2301534: sklo
+    2301536: sklo.001
+    2301538: sklo.002
     3300000: Cylinder
     3300002: Cylinder.001
     3300004: Cylinder.002
@@ -3051,6 +3108,25 @@ ModelImporter:
     3301496: Salatt.018
     3301498: Salatt.019
     3301500: Stena.001
+    3301502: Stena.002
+    3301504: Stena.003
+    3301506: Stena.004
+    3301508: Stena.005
+    3301510: Stena.006
+    3301512: Stena.007
+    3301514: Stena.008
+    3301516: Stena.009
+    3301518: Podlaha bok.002
+    3301520: Podlaha bok.003
+    3301522: Podlaha bok.004
+    3301524: Podlaha bok.005
+    3301526: Podlaha bok.006
+    3301528: Podlaha bok.007
+    3301530: Podlaha bok.008
+    3301532: Podlaha bok.009
+    3301534: sklo
+    3301536: sklo.001
+    3301538: sklo.002
     4300000: Plane
     4300002: Regal rohliky
     4300004: Regal kaiserky
@@ -3802,6 +3878,25 @@ ModelImporter:
     4301496: Podlaha.009
     4301498: Podlaha.010
     4301500: Podlaha.011
+    4301502: Stena.002
+    4301504: Stena.003
+    4301506: Stena.004
+    4301508: Stena.005
+    4301510: Stena.006
+    4301512: Stena.007
+    4301514: Stena.008
+    4301516: Stena.009
+    4301518: Podlaha bok.002
+    4301520: Podlaha bok.003
+    4301522: Podlaha bok.004
+    4301524: Podlaha bok.005
+    4301526: Podlaha bok.006
+    4301528: Podlaha bok.007
+    4301530: Podlaha bok.008
+    4301532: Podlaha bok.009
+    4301534: sklo
+    4301536: sklo.001
+    4301538: sklo.002
   materials:
     importMaterials: 1
     materialName: 0

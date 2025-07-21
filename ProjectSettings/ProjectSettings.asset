@@ -80,7 +80,7 @@ PlayerSettings:
   useMacAppStoreValidation: 0
   macAppStoreCategory: public.app-category.games
   gpuSkinning: 0
-  graphicsJobs: 0
+  graphicsJobs: 1
   xboxPIXTextureCapture: 0
   xboxEnableAvatar: 0
   xboxEnableKinect: 0
@@ -102,8 +102,8 @@ PlayerSettings:
   n3dsIsProfilerDisabled: 0
   n3dsMicrophonePolicy: 1
   n3dsFmodLibrary: 0
-  n3dsVSyncType: 0
-  n3dsStereoViewType: 1
+  n3dsVSyncType: 1
+  n3dsStereoViewType: 2
   n3dsStereoSliderOffMode: 0
   ignoreAlphaClear: 0
   xboxOneResolution: 0
@@ -686,9 +686,9 @@ PlayerSettings:
   n3dsCfaFiles: []
   n3dsManualFile: {fileID: 0}
   n3dsDiscloseManual: 0
-  n3dsEnableGyroscope: 1
+  n3dsEnableGyroscope: 0
   n3dsDisableIRSensor: 0
-  n3dsEnableExtraPad: 1
+  n3dsEnableExtraPad: 0
   stvDeviceAddress: 
   stvProductDescription: 
   stvProductAuthor: 

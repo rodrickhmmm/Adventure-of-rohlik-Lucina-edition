@@ -12,8 +12,10 @@ TrueTypeFontImporter:
   fontName: Comic Sans MS
   fontNames:
   - Comic Sans MS
-  fallbackFontReferences: []
-  customCharacters: "A \xC1BC\u010CD\u010EE\xC9\u011AFGHhI\xCDJKLMN\u0147O\xD3PQR\u0158S\u0160T\u0164U\xDA\u016EVWXY\xDDZ\u017Da\xE1bc\u010Dd\u010Fe\xE9\u011Bfgi\xEDjklmn\u0148o\xF3pqr\u0159s\u0161t\u0165u\xFA\u016Fvwxy\xFDz\u017E1234567890%,."
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 08bab791b3c45d04b9ff5d2c551e724f, type: 3}
+  - {fileID: 12800000, guid: 667cb8e55c252cb409099e9ea0b2aa0f, type: 3}
+  customCharacters: "A \xC1BC\u010CD\u010EE\xC9\u011AFGHhI\xCDJKLMN\u0147O\xD3PQR\u0158S\u0160T\u0164U\xDA\u016EVWXY\xDDZ\u017Da\xE1bc\u010Dd\u010Fe\xE9\u011Bfgi\xEDjklmn\u0148o\xF3pqr\u0159s\u0161t\u0165u\xFA\u016Fvwxy\xFDz\u017E1234567890%,.@"
   fontRenderingMode: 0
   ascentCalculationMode: 1
   useLegacyBoundsCalculation: 0

@@ -5,7 +5,8 @@ using UnityEngine.SceneManagement;
 
 public class MainMenuTlacitko : MonoBehaviour {
     public void Click() {
-        Load.sceneToLoad = 1;
+        Debug.Log("Kliknuto na tlačítko");
+		Load.sceneToLoad = 1;
         SceneManager.LoadScene("loadscreen");
     }
 }
