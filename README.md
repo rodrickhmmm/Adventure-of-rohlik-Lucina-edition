@@ -1,6 +1,8 @@
 # Adventure of Rohlik: Lučina Edition
 
-![Rohlik s Lučinou](/ReadmeAssets/rohlikslucinou.png "To nen cum ale Lučina!")
+<p align="center">
+  <img src="/ReadmeAssets/Logo.png" alt="Adventure of Rohlik" width="420">
+</p>
 
 ## Přehled
 
