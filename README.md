@@ -47,7 +47,7 @@ Při testování na novějších modelech (New 3DS, New 3DS XL a New 2DS XL) hra
 
 Lučina Edition je postavená v Unity a navazuje na starší verze ve Scratchi a GameMaker Studio 2. V repozitáři jsou Unity projekt, scény, skripty a assety. Kód obsahuje také části specifické pro 3DS; potřebné nástroje pro sestavení hry na této platformě nejsou součástí repozitáře.
 
-Soubory CCI pro Nintendo 3DS/2DS jsou v samostatném repozitáři [AofRccifiles](https://github.com/rodrickhmmm/AofRccifiles/tree/main).
+Soubory CCI pro Nintendo 3DS/2DS jsou v samostatném repozitáři [AofRccifiles](https://github.com/rodrickhmmm/AofRccifiles/tree/main). Najdeš tam i novější verze než v releasech tady.
 
 ## Instalace Lučina Edition
 
