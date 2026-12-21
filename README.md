@@ -6,7 +6,7 @@
 
 ## Přehled
 
-Adventure of Rohlik je 2.5D plošinovka o rohlíku, který utekl z pekárny a teď se snaží uniknout babičkám, hlídačům a dalším nepřátelům. Lučina Edition vznikala v Unity pro Nintendo 3DS. Před ní existovala ještě verze v GameMakeru a úplně první pokus ve Scratchi.
+Adventure of Rohlik je plošinovka o rohlíku, který utekl z pekárny a snaží se uniknout babičkám, hlídačům a dalším nepřátelům. Lučina Edition je 2.5D verze vytvořená v Unity pro Nintendo 3DS. Starší Šukafon Edition i původní verze ve Scratchi byly 2D.
 
 ## Stav projektu
 
@@ -18,7 +18,7 @@ Po zhruba dvou letech na GitHubu už projekt dál nerozvíjím. Je to pro mě v 
 
 - **Platforma:** Nintendo 3DS
 - **Engine:** Unity 5.6.6f2
-- **Co v ní je:** 2.5D plošinovka, honičky a ovládání upravené pro 3DS. Některé úrovně a nápady zůstaly nedokončené. Výkon se liší podle modelu konzole.
+- **Co v ní je:** 2.5D plošinovka a ovládání upravené pro 3DS. První level není celý dodělaný. Výkon se liší podle modelu konzole.
 
 ### Šukafon Edition
 
@@ -51,7 +51,7 @@ Lučina Edition je postavená v Unity a navazuje na starší verze ve Scratchi a
 
 Pokud máš 3DS připravené na instalaci homebrew her:
 
-1. Stáhni soubor `.cia` z [vydání 4.4](https://github.com/rodrickhmmm/Adventure-of-rohlik-Lucina-edition/releases/tag/4.4).
+1. Stáhni soubor `.cia` z [nejnovějšího vydání](https://github.com/rodrickhmmm/Adventure-of-rohlik-Lucina-edition/releases/latest).
 2. Nainstaluj ho na konzoli pomocí kompatibilního správce, například FBI.
 3. Spusť hru.
 
